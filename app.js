@@ -42,7 +42,7 @@ const links = [
   {title:"Time Adjustment",description:"Submit a time adjustment",category:"Employee Services",url:"https://docs.google.com/forms/d/e/1FAIpQLSeiEExxWT88-EGZL6zvqp1z72a5sswMqvVydu997n24ps-M0A/viewform",icon:"clock"},
   {title:"Tyler Employee Access",description:"Access employee information, pay statements and tax documents",category:"Employee Services",url:"https://watsmontgomerycntoh.employeeaccess.tylerapp.com/main/",icon:"id"},
   {title:"Payroll Exception Report",description:"Review payroll actions and ride-up assignments",category:"Employee Services",url:"https://wtfd-fleet-tv.hartleywtfd.workers.dev/member-review.html",icon:"clipboard"},
-  {title:"Employee Info Update",description:"Update employee information",category:"Employee Services",url:"https://arcg.is/1viuH03",icon:"id"},
+  {title:"Employee Info Update",description:"Update employee information",category:"Employee Services",url:"https://onboarding.washingtontwpfire.org/update-my-information",icon:"id"},
   {title:"Exposure Form",description:"Submit an exposure report",category:"Employee Services",url:"https://www.exposure.washingtontwpfire.org",icon:"plus"},
   {title:"Award Nominations",description:"Submit an award nomination",category:"Employee Services",url:"https://awards.washingtontwpfire.org/",icon:"trophy"},
 
